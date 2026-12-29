@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #071B3A;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #071B3A;
+    color: #FFFFFF;
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Sora', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbar aligned with the navy & yellow theme */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071B3A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #132E55;
+  border-radius: 9999px;
+  border: 2px solid #071B3A;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FACC15;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
